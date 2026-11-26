@@ -1,0 +1,11 @@
+__pycache__/
+*.egg-info/
+.venv/
+/build/
+/dist/
+*.gba
+*.agb
+*.elf
+*.map
+*.jsonl
+*.csv

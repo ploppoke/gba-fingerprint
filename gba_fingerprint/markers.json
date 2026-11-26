@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "tags": {
+    "1.6.0": "7b3f72f5ff6d8014c9df78771cfa9385a3fe6b57",
+    "1.7.0": "c409ae415271904ae74a69692b5751a87c1928fa",
+    "1.7.4": "bb01ab6ff13f55d09f355b3259a11fa804c18814",
+    "1.8.0": "107bcdf6231beb59f29e2d964c0602d844e4c259",
+    "1.9.4": "2e6562740674f29be8c756fe6a6a91f8d5322d46",
+    "1.10.0": "7f494f8314b1fe39c470b35226cff2c011cb0e70",
+    "1.14.0": "da5a2ca70cc7f8178a51436855ae3f290fb5a7c5",
+    "1.15.0": "150649546e909fe96591be707c0fc1810b86480b",
+    "1.15.3": "b669d9ccf9c148070b99eba11cd65f6071be0741",
+    "1.16.0": "a9d9c29acc53c6f80c39729dfbb995001ff2d2f4",
+    "1.16.2": "ad0fd4d17f546ca6fd8d785c8724f9382e6e9382",
+    "1.17.0": "e8bd1cd7b03fc032ea37e3ecd38b379b5d01a1e7",
+    "1.17.1": "bb1093a7c72d3961d9a37d8e02ad2abc2c866682",
+    "1.17.2": "79dd436920845ebc145577649de624f65298c209"
+  },
+  "markers": [
+    {"id":"version-buffer", "kind":"symbol", "value":"BufferExpansionVersion", "since":"1.7.0", "anchor":"https://github.com/rh-hideout/pokeemerald-expansion/commit/c409ae415271904ae74a69692b5751a87c1928fa", "pr":3743},
+    {"id":"version-menu-label", "kind":"hex", "value":"bfece4d5e2e7dde3e200d0d9e6e7dde3e2ff", "description":"English Gen III charmap: Expansion Version", "since":"1.7.0", "anchor":"https://github.com/rh-hideout/pokeemerald-expansion/commit/c409ae415271904ae74a69692b5751a87c1928fa", "pr":3743},
+    {"id":"move-info-table", "kind":"symbol", "value":"gMovesInfo", "since":"1.8.0", "anchor":"https://github.com/rh-hideout/pokeemerald-expansion/commit/107bcdf6231beb59f29e2d964c0602d844e4c259", "pr":4259}
+  ]
+}

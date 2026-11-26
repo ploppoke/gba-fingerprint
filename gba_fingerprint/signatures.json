@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "artifacts": {
+    "a9dec84dfe7f62ab2220bafaef7479da0929d066ece16a6885f6226db19085af": {"family":"AGBCC","version":"2.9-arm-000512","source":"https://github.com/ploppoke/gba-tools/blob/680404780e01b518ce358f15d2a19e5b2a8202eb/proof/REPORT.md"},
+    "63c822e8e245556e6e269f227506b25d787d29cda1b3466c94d99c4cc059ca53": {"family":"AGBCC","version":"2.9-arm-000512","source":"Local Emerald ELF: GNU C producer and linker map referencing tools/agbcc"},
+    "41fca4d5776352568888da85bdcf9a1aac9da47a78cf677e8a58f8933996266e": {"family":"devkitARM","version":"16.1.0","source":"https://github.com/ploppoke/gba-tools/blob/680404780e01b518ce358f15d2a19e5b2a8202eb/proof/REPORT.md"},
+    "0b68b4d7e510bb216669b53c3d7980e898fa64edf98502b7c2cf0360aa3d2489": {"family":"devkitARM","version":"16.1.0","source":"Local Moemon ELF: matching GNU C23 runtime and devkitARM 16.1.0 linker-map path"},
+    "2c083dab421048a078dfbc981a726c86fb149d7e45205970baa78fed958cb771": {"family":"clang","source":"https://github.com/ploppoke/gba-tools/blob/680404780e01b518ce358f15d2a19e5b2a8202eb/proof/REPORT.md"},
+    "e0c99483f2556ae77ccd6cd4ccc2642bccb29957b5c7daa8415780351ac0ebfc": {"family":"clang","source":"Local fufufu O-MVLL build log records LLVM clang with -fpass-plugin and the linked output matches this SHA-256"},
+    "da635089e7f1205f4fd1366f851e7e806298740205634799c810089893440da5": {"family":"clang","source":"Local fufufu O-MVLL build log records LLVM clang with -fpass-plugin; paired ROM"},
+    "6ac70bc26ced8ceedcd0d0adb6fdff1b71d8b8db078a560006e007b7eb76d9b4": {"family":"clang","source":"https://github.com/ploppoke/gba-tools/blob/680404780e01b518ce358f15d2a19e5b2a8202eb/proof/REPORT.md"},
+    "bdeb7360f640bb55af766e7e7b369a8ada58d6f62f233ba4fa178ffd7ca617dd": {"family":"clang","source":"https://github.com/ploppoke/gba-tools/blob/680404780e01b518ce358f15d2a19e5b2a8202eb/proof/REPORT.md"},
+    "ce1cd23a9a0b750731b27f3233ed14eacb110a6cceac22a1b340a2a915435c04": {"family":"Wonderful Toolchain","source":"https://github.com/ploppoke/gba-tools/blob/680404780e01b518ce358f15d2a19e5b2a8202eb/proof/REPORT.md"}
+  },
+  "routines": [
+    {"symbol":"__divsi3","runtime":"AGBCC libgcc","hex":"002941d010b4041c4c40a44601230022002900d549420028","reference":"63c822e8e245556e6e269f227506b25d787d29cda1b3466c94d99c4cc059ca53"},
+    {"symbol":"__modsi3","runtime":"AGBCC libgcc","hex":"012300295ed000d5494210b401b4002800d5404288424fd3","reference":"63c822e8e245556e6e269f227506b25d787d29cda1b3466c94d99c4cc059ca53"},
+    {"symbol":"__divsi3","runtime":"GCC libgcc, observed in devkitARM 16.1.0","hex":"000051e34300000a01c020e000106142012051e22700000a","reference":"0b68b4d7e510bb216669b53c3d7980e898fa64edf98502b7c2cf0360aa3d2489"},
+    {"symbol":"__udivsi3","runtime":"GCC libgcc, observed in devkitARM 16.1.0","hex":"012051e21eff2f013600003a010050e12200009a020011e1","reference":"0b68b4d7e510bb216669b53c3d7980e898fa64edf98502b7c2cf0360aa3d2489"},
+    {"symbol":"__divsi3","runtime":"observed in Moemon release (devkitARM-linked)","hex":"b0b502af0c000500c01729004140081ae11722004a40511a","reference":"16e2c9041a80bd84e8c45f2547963aa828b75f41f18fcc138fe0a75d804d2c8a"},
+    {"symbol":"__udivsi3","runtime":"shared by local clang and Wonderful builds","hex":"010051e31900003a1eff2f01010050e10000a0331eff2f31","reference":"2c083dab421048a078dfbc981a726c86fb149d7e45205970baa78fed958cb771"}
+  ],
+  "startup": [
+    {"prefix":"1200a0e300f029e128d09fe51f00a0e300f029e118d09fe5", "value":"legacy Emerald crt0 prologue; observed in local AGBCC build"},
+    {"prefix":"1200a0e300f029e134d09fe51f00a0e300f029e124d09fe5", "value":"modern Emerald crt0 prologue; shared by local GCC and clang builds"}
+  ],
+  "releases": [
+    {"family":"devkitARM","release":"r66","gcc_version":"15.1.0","source":"https://github.com/devkitPro/buildscripts/releases/tag/devkitARM_r66"},
+    {"family":"devkitARM","release":"r67","gcc_version":"15.2.0","source":"https://github.com/devkitPro/buildscripts/releases/tag/devkitARM_r67"}
+  ]
+}

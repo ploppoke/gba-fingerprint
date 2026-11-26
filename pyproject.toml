@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gba-fingerprint"
+version = "0.1.0"
+description = "Evidence-first provenance and corpus comparison for GBA ROMs and ELFs"
+requires-python = ">=3.10"
+dependencies = ["gba-tools @ git+https://github.com/ploppoke/gba-tools.git@680404780e01b518ce358f15d2a19e5b2a8202eb"]
+
+[project.scripts]
+gba-fingerprint = "gba_fingerprint.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["gba_fingerprint*"]
+
+[tool.setuptools.package-data]
+gba_fingerprint = ["*.json"]
